@@ -10,4 +10,4 @@ Conditional Formatting Part 2 - https://www.youtube.com/watch?v=k3iVZbx8JU8
 Customising visuals - https://www.youtube.com/watch?v=_c_Abmy3rnw
 Customised ToolTp - https://www.youtube.com/watch?v=GVh74RKe-dw
 Creating Measure Table and Folders - https://www.youtube.com/watch?v=61ohblk1Lm0
-
+Time Intelligence - https://www.youtube.com/watch?v=dLON3mj0los&list=PLWQB3PEUJKRn1Y_s8whVWEoPPZa6Wm8B6&index=52&pp=iAQBsAgC
